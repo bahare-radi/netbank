@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NetBank Saman</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Vazirmatn";
+      }
+
+      .cp {
+        cursor: pointer;
+      }
+
+      .bg-header,
+      .bg-footer {
+        background-color: #e2edf3;
+      }
+
+      .fs-10 {
+        font-size: 10px;
+      }
+
+      .fs-12 {
+        font-size: 12px;
+      }
+
+      .fs-13 {
+        font-size: 13px;
+      }
+
+      .fs-14 {
+        font-size: 14px;
+      }
+
+      .fs-17 {
+        font-size: 17px;
+      }
+
+      .fs-20 {
+        font-size: 20px;
+      }
+
+      .fw-500 {
+        font-weight: 500;
+      }
+
+      .language-color-active {
+        color: #28628f;
+      }
+
+      .language-color-not-active,
+      .footer-title {
+        color: #3d3d3d;
+      }
+
+      .language-color-not-active:hover {
+        color: #28628f;
+      }
+
+      .enter-color,
+      .footer-text-color {
+        color: #8f8f8f;
+      }
+
+      .activation-color {
+        color: #0aa2d8;
+      }
+
+      .enter-btn {
+        font-size: 12px;
+        background-color: #0aa2d8;
+        border: none;
+        border-radius: 5px;
+        color: #fff;
+        padding: 8px 30px;
+      }
+
+      .enter-btn:hover {
+        background-color: #0d83ae;
+      }
+
+      .description {
+        background-color: #f1fafd;
+        border-radius: 10px;
+      }
+
+      .footer-icon {
+        width: 32px;
+        height: 32px;
+      }
+
+      @media (max-width: 768px) {
+        .footer-section {
+          width: 100% !important;
+        }
+
+        .footer-col {
+          margin-bottom: 20px;
+        }
+
+        .footer-logo-text {
+          justify-content: start !important;
+          text-align: right;
+        }
+
+        .footer-logo-text img {
+          margin-right: 12px !important;
+        }
+
+        .footer-links {
+          padding-right: 0 !important;
+          padding-left: 0 !important;
+          text-align: right;
+        }
+
+        .footer-apps {
+          justify-content: flex-start !important;
+          padding-right: 0 !important;
+        }
+
+        .footer-apps img {
+          margin-right: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-header">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link fs-13" href="#">بانکداری شخصی</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fs-13" href="#">مشتریان برتر</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fs-13" href="#">اصناف و شرکت‌های کوچک</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fs-13" href="#">شرکت‌های کلان</a>
+            </li>
+          </ul>
+        </div>
+        <div class="fs-13">
+          <span class="pe-3 language-color-active">FA</span
+          ><span class="language-color-active">|</span
+          ><span class="ps-3 language-color-not-active cp">EN</span>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand pe-4" href="#"
+          ><img src="./netbank-saman/logo.svg" alt=""
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item fs-14">
+              <a class="nav-link" href="#">سپرده ها</a>
+            </li>
+            <li class="nav-item fs-14">
+              <a class="nav-link" href="#">خدمات اعتباری</a>
+            </li>
+            <li class="nav-item fs-14">
+              <a class="nav-link" href="#">بیمه</a>
+            </li>
+            <li class="nav-item fs-14 dropdown">
+              <a class="nav-link" href="#"> سرمایه گذاری </a>
+            </li>
+            <li class="nav-item fs-14">
+              <a class="nav-link" href="#">خدمات الکترونیک</a>
+            </li>
+            <li class="nav-item fs-14">
+              <a class="nav-link" href="#">ارتباط با سامان</a>
+            </li>
+          </ul>
+        </div>
+        <span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#0AA2D8" class="bi bi-search" viewBox="0 0 16 16">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+          </svg>
+        </span>
+      </div>
+    </nav>
+
+    <section class="container mt-4">
+      <div class="row justify-content-center">
+        <!-- فرم ورود -->
+        <div class="col-lg-3 col-12 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title text-center pt-3 pb-3 enter-color fw-bold fs-20">
+                ورود به نت‌بانک
+              </h5>
+              <h6 class="d-inline-block card-subtitle mb-2 fs-12 pe-4 enter-color fw-500">
+                قبلا نت‌بانک خود را فعال نکردید؟
+              </h6>
+              <span class="pe-3">
+                <a class="text-decoration-none activation-color fs-12" href="#">فعالسازی</a>
+              </span>
+              <div class="form-floating mb-3 mt-4">
+                <input type="text" class="form-control" id="floatingInput" placeholder="نام کاربری" />
+                <label for="floatingInput">نام کاربری</label>
+              </div>
+              <div class="form-floating mb-4">
+                <input type="password" class="form-control" id="floatingPassword" placeholder="رمز عبور" />
+                <label for="floatingPassword">رمز عبور</label>
+              </div>
+              <div class="form-check form-check-reverse">
+                <input class="form-check-input" type="checkbox" value="" id="reverseCheck1" />
+                <label class="form-check-label fs-12 language-color-not-active" for="reverseCheck1">
+                  رمز یکبار مصرف
+                </label>
+                <span class="float-end">
+                  <a class="text-decoration-none activation-color fs-10" href="#">فراموشی رمز</a>
+                </span>
+              </div>
+              <div class="mt-3 text-center">
+                <button class="enter-btn">ورود</button>
+              </div>
+              <div class="description mt-3">
+                <p class="fs-10 p-3">
+                  اگر نام کاربری خود را از طریق تنظیمات صفحه کاربری تغییر داده اید
+                  برای ورود از نام کاربری جدید استفاده کنید.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- اسلایدر -->
+        <div class="col-lg-6 col-12">
+          <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner rounded-4">
+              <div class="carousel-item active">
+                <img src="./netbank-saman/samanium.jpg" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img src="./netbank-saman/mobilet.jpg" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img src="./netbank-saman/rule.jpg" class="d-block w-100" alt="..." />
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="container-fluid bg-footer mt-5 pt-4 pb-4">
+      <section class="container footer-section">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 col-12 footer-col d-flex footer-logo-text">
+            <img class="footer-icon mt-1" src="./netbank-saman/news.png" alt="" />
+            <div class="me-2 d-flex flex-column lh-base">
+              <a class="text-decoration-none footer-text-color fs-13 text-end" href="#">سامان رسانه</a>
+              <a class="text-decoration-none footer-text-color fs-13" href="#">اخبار، مجلات و ...</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col d-flex footer-logo-text">
+            <img class="footer-icon mt-1" src="./netbank-saman/contact.png" alt="" />
+            <div class="me-2 d-flex flex-column lh-base">
+              <a class="text-decoration-none footer-text-color fs-13 text-end" href="#">ارتباط با سامان</a>
+              <a class="text-decoration-none footer-text-color fs-13" href="#">تماس تلفنی، ارسال ایمیل و ...</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col d-flex footer-logo-text">
+            <img class="footer-icon mt-1" src="./netbank-saman/submit.png" alt="" />
+            <div class="me-2 d-flex flex-column lh-base">
+              <a class="text-decoration-none footer-text-color fs-13 text-end" href="#">ثبت دیدگاه</a>
+              <a class="text-decoration-none footer-text-color fs-13" href="#">پیشنهاد، انتقاد و ...</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col d-flex footer-logo-text">
+            <img class="footer-icon mt-1" src="./netbank-saman/loc.png" alt="" />
+            <div class="me-2 d-flex flex-column lh-base">
+              <a class="text-decoration-none footer-text-color fs-13 text-end" href="#">نزدیک‌ترین شعب سامان</a>
+              <a class="text-decoration-none footer-text-color fs-13" href="#">تهران، شهرستان</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container footer-section mt-4">
+        <div class="row text-center mb-3">
+          <div class="col-lg-3 col-md-6 col-12 footer-col">
+            <h6 class="footer-title fs-13">درباره سامان</h6>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col">
+            <h6 class="footer-title fs-13">شبکه‌های اجتماعی</h6>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col">
+            <h6 class="footer-title fs-13">دسترسی سریع</h6>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col">
+            <h6 class="footer-title fs-17">موبایل بانک سامان (موبایلت)</h6>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-3 col-md-6 col-12 footer-col">
+            <ul class="p-0 list-unstyled footer-links" style="padding-right: 35px !important; text-align: right;">
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">گزارش سالانه</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">تاریخچه سامان</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">گروه مالی سامان</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">دستاوردهای سامان</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">گزارش شفافیت مالی</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">فرصت‌های شغلی</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">مسئولیت اجتماعی</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col">
+            <ul class="p-0 list-unstyled footer-links" style="padding-left: 45px !important; text-align: right;">
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">آپارات</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">لینکداین</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">اینستاگرام</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col">
+            <ul class="p-0 pe-4 list-unstyled footer-links" style="text-align: right;">
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">پورتال سهامداران</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">سامانه تسهیلات</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">محاسبه شبای بانکی</a></li>
+              <li><a class="text-decoration-none fs-13 footer-text-color" href="#">سامان ویکی</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 footer-col d-flex footer-apps">
+            <img style="width: 124px; height: 37px" src="./netbank-saman/pwa.png" alt="" />
+            <img style="width: 124px; height: 37px" src="./netbank-saman/mobillet.png" alt="" />
+          </div>
+        </div>
+      </section>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
